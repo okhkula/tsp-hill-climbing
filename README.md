@@ -30,15 +30,13 @@ Hill climbing reaches the best known tour on the smallest instance and stays wit
 
 ## 📁 Contents
 
-Everything is in [`AI FUND/`](AI%20FUND):
-
-- `Hill_climbing_<instance>.ipynb` — one notebook per TSPLIB instance
-- `AI- report- Bibi (2).docx` — the written report
+- [`notebooks/`](notebooks): one notebook per TSPLIB instance (`hill_climbing_<instance>.ipynb`)
+- [`tsp-hill-climbing-report.docx`](tsp-hill-climbing-report.docx): the written report
 
 ## ▶️ Running it
 
 ```bash
-pip install tsplib95 numpy
+pip install -r requirements.txt
 ```
 
 Download the matching `.tsp` file from [TSPLIB95](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/), place it next to the notebook (or in your Google Drive when using Colab), and run all cells.
